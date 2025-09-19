@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML-harjoitus</title>
+    <style>
+        .testialue {
+            border: 2px solid green;
+            background-color: #001f3f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Tervetuloa!</h1>
+    <h2>HTML:n harjoittelua</h2>
+    <h3>Otsikko 3</h3>
+
+    <p>Tässä harjoituksessa testataan HTML:n peruselementtejä. Tämä kappale on kirjoitettu paragraph-tagilla.</p>
+
+    <h2>Kysymykset ja vastaukset</h2>
+
+    <h3>1. Miten tyhjän tagin käyttö eroaa muista tageista?</h3>
+    <p>Tyhjällä tagilla ei ole lopetustagia. Esimerkiksi &lt;br&gt; ja &lt;img&gt; ovat tyhjiä, eli ne sulkeutuvat itsessään.</p>
+
+    <h3>2. Mitä "Case sensitive" tarkoittaa?</h3>
+    <p>Se tarkoittaa, että isot ja pienet kirjaimet merkitsevät. HTML ei ole case sensitive, eli &lt;BODY&gt; ja &lt;body&gt; toimivat samalla tavalla.</p>
+
+    <h2>Lista</h2>
+    <ul>
+        <li>Opin HTML:n perusteet</li>
+        <li>Tein oman sivun</li>
+        <li>Julkaisin sen GitHub Pagesiin</li>
+    </ul>
+
+    <h2>Kuva</h2>
+    <img src="https://www.w3schools.com/html/img_girl.jpg" alt="Esimerkkikuva" width="300">
+
+    <h2>Linkit</h2>
+    <p><a href="https://www.salpaus.fi" target="_blank">Salpauksen sivut</a></p>
+    <p><a href="portfolio.html">Portfolio-sivulleni</a></p>
+
+    <div class="testialue">
+        Testailua
+    </div>
+
+    <h2>Lomake</h2>
+    <form>
+        <label for="nimi">Nimi:</label><br>
+        <input type="text" id="nimi" name="nimi"><br><br>
+
+        <label for="email">Sähköposti:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="ika">Ikä:</label><br>
+        <input type="number" id="ika" name="ika"><br><br>
+
+        <input type="submit" value="Lähetä">
+    </form>
+
+</body>
+</html>
